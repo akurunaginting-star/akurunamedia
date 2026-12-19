@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://akurunamedia.id/</loc>
-    <changefreq>hourly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://akurunamedia.id/</loc></url>
+  <url><loc>https://akurunamedia.id/ekonomi/proyeksi-ekonomi-2027/</loc></url>
+  <url><loc>https://akurunamedia.id/ekonomi/bi-rate-dan-bunga-kredit/</loc></url>
+  <url><loc>https://akurunamedia.id/ekonomi/apa-itu-inflasi/</loc></url>
+  <url><loc>https://akurunamedia.id/teknologi/komdigi-riset-dan-talenta/</loc></url>
+  <url><loc>https://akurunamedia.id/teknologi/anthropic-arm-standar-perangkat/</loc></url>
 </urlset>
